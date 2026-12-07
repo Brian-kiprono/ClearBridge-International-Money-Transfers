@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://clearbridge.example/</loc></url>
+  <url><loc>https://clearbridge.example/about</loc></url>
+  <url><loc>https://clearbridge.example/how-it-works</loc></url>
+  <url><loc>https://clearbridge.example/pricing</loc></url>
+  <url><loc>https://clearbridge.example/currencies</loc></url>
+  <url><loc>https://clearbridge.example/security</loc></url>
+  <url><loc>https://clearbridge.example/help</loc></url>
+  <url><loc>https://clearbridge.example/contact</loc></url>
+  <url><loc>https://clearbridge.example/legal/privacy</loc></url>
+  <url><loc>https://clearbridge.example/legal/terms</loc></url>
+  <url><loc>https://clearbridge.example/legal/cookies</loc></url>
+</urlset>

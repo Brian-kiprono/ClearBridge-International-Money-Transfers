@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /how-it-works
+Allow: /pricing
+Allow: /currencies
+Allow: /security
+Allow: /help
+Allow: /contact
+Allow: /legal/
+Disallow: /app/
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://clearbridge.example/sitemap.xml

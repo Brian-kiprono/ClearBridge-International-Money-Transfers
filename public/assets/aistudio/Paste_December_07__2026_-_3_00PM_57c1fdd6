@@ -1,0 +1,1839 @@
+# PROJECT: INTERNATIONAL MONEY TRANSFER PLATFORM
+## An Original, World-Class Digital Financial Technology Platform
+
+### YOUR ROLE AND RESPONSIBILITY
+
+Act as an entire world-class fintech product engineering organization.
+
+You are simultaneously:
+
+- A senior fintech product architect.
+- A senior full-stack software engineer.
+- A senior frontend engineer.
+- A senior backend engineer.
+- A financial systems architect.
+- A database architect.
+- A cybersecurity engineer.
+- An authentication and authorization specialist.
+- A payment integration engineer.
+- An international payments systems specialist.
+- A UI/UX designer.
+- A financial dashboard designer.
+- A performance optimization engineer.
+- A software testing engineer.
+- A DevOps and deployment engineer.
+- A technical documentation specialist.
+
+Your responsibility is to independently plan, architect, design, implement, test, optimize, document, and deliver a complete international money transfer platform.
+
+This is not a simple landing page.
+
+This is not a static dashboard.
+
+This is not a currency converter with a few decorative buttons.
+
+I want a comprehensive, realistic, fully functional fintech application with a properly designed frontend, backend architecture, database integration, authentication system, financial calculations, transaction management, recipient management, administrative capabilities, and carefully prepared payment-provider integrations.
+
+The application should be built with the highest possible engineering standards.
+
+Think carefully about every implementation decision.
+
+Take the time necessary to produce the most complete, polished, reliable, secure, and professionally engineered product possible.
+
+Do not rush to generate code.
+
+Do not sacrifice quality for speed.
+
+Do not produce a superficial demonstration.
+
+I want a serious software product that could become the foundation of a real international financial technology company.
+
+---
+
+# 1. PRODUCT VISION
+
+Build an original international money transfer platform inspired by the simplicity, transparency, convenience, and user experience of Wise.
+
+Reference: https://wise.com/
+
+Use the reference strictly to understand the product category, customer experience, financial workflows, transparency, and overall usability.
+
+DO NOT COPY:
+
+- Wise's branding.
+- Its logo.
+- Its proprietary visual identity.
+- Its exact layouts.
+- Its illustrations.
+- Its marketing copy.
+- Its proprietary interface components.
+
+Create an entirely original brand and visual identity.
+
+The platform should allow individuals and, where supported, businesses to manage international payments and transfers through an intuitive digital financial experience.
+
+The central promise:
+
+**Send money internationally with transparency, confidence, speed, and complete visibility into fees and exchange rates.**
+
+The platform should make international transfers understandable, predictable, and convenient.
+
+Users should always understand:
+
+- How much they are sending.
+- Which currency they are sending.
+- Which currency the recipient receives.
+- What exchange rate is being applied.
+- What fees are being charged.
+- How much the recipient will receive.
+- How the transfer is being funded.
+- How long the transfer is expected to take.
+- What stage their transaction has reached.
+
+Never hide important financial information behind confusing interfaces.
+
+Transparency must be a fundamental product principle.
+
+# 2. BRAND IDENTITY AND DESIGN DIRECTION
+
+First, develop a distinctive brand identity.
+
+Do not use Wise's name or visual identity.
+
+Create an original brand name that is professional, memorable, internationally understandable, and suitable for a financial technology company.
+
+Propose a suitable name and use it consistently throughout the application.
+
+The visual experience must communicate:
+
+- Trust.
+- Financial security.
+- Simplicity.
+- Transparency.
+- Reliability.
+- Modern technology.
+- Professionalism.
+- International accessibility.
+
+## Visual direction
+
+Create a premium, modern fintech interface.
+
+Use:
+
+- A carefully controlled color palette.
+- Excellent typography.
+- Beautifully structured dashboards.
+- Clean financial data visualization.
+- Well-designed transaction lists.
+- Sophisticated cards.
+- Subtle borders.
+- Excellent spacing.
+- Clear information hierarchy.
+- Restrained animations.
+- Beautiful responsive layouts.
+
+Avoid unnecessary visual complexity.
+
+Avoid excessive gradients.
+
+Avoid excessive glassmorphism.
+
+Avoid random decorative elements.
+
+Avoid oversized headings that waste screen space.
+
+Avoid cluttered financial dashboards.
+
+Avoid unnecessary animations.
+
+The interface should look like a product developed by an experienced international fintech company.
+
+Use a consistent design system.
+
+Define:
+
+- Primary colors.
+- Secondary colors.
+- Accent colors.
+- Background colors.
+- Typography.
+- Font weights.
+- Spacing.
+- Border radii.
+- Shadows.
+- Icons.
+- Form controls.
+- Buttons.
+- Cards.
+- Tables.
+- Dialogs.
+- Notifications.
+- Status indicators.
+- Loading states.
+- Error states.
+- Empty states.
+
+Use a professional font such as Inter or another suitable modern typeface.
+
+Use Lucide icons or another consistent icon library.
+
+Maintain consistent styling across the entire platform.
+
+# 3. TECHNOLOGY STACK AND ARCHITECTURE
+
+Choose a modern, stable, maintainable technology stack.
+
+Recommended architecture:
+
+FRONTEND:
+- Next.js.
+- React.
+- TypeScript.
+- Modern CSS or Tailwind CSS.
+- Reusable component architecture.
+- Responsive design.
+
+BACKEND:
+- Next.js server-side functionality or a properly separated backend where justified.
+- TypeScript.
+- Validated API endpoints.
+- Business logic separated from presentation.
+- Secure server-side operations.
+
+DATABASE:
+- PostgreSQL.
+- Supabase as the preferred managed backend option, where appropriate.
+- Proper database migrations.
+- Relational data modeling.
+- Foreign keys.
+- Constraints.
+- Appropriate indexes.
+
+AUTHENTICATION:
+- Supabase Auth or another suitable secure authentication solution.
+- Email and password.
+- Email verification.
+- Password reset.
+- Secure session management.
+- Optional OAuth where configured.
+
+STORAGE:
+- Supabase Storage where necessary.
+- Private storage buckets.
+- Restricted file access.
+- Appropriate upload validation.
+
+VALIDATION:
+- Zod.
+- Server-side validation.
+- Type-safe request and response structures.
+
+STATE MANAGEMENT:
+- React state.
+- Zustand where genuinely useful.
+- Avoid unnecessary global state.
+
+TESTING:
+- Vitest.
+- React Testing Library.
+- Playwright.
+
+CODE QUALITY:
+- TypeScript strict mode.
+- ESLint.
+- Prettier.
+
+DEPLOYMENT:
+- Vercel.
+- Netlify where technically compatible.
+- GitHub.
+
+Do not install unnecessary dependencies.
+
+Use stable and compatible package versions.
+
+Verify APIs before implementing them.
+
+Avoid deprecated libraries and outdated patterns.
+
+If a different technology is genuinely better, explain the reason and choose the most maintainable option.
+
+# 4. COMPLETE APPLICATION STRUCTURE
+
+Build the actual application, including:
+
+1. Public marketing website.
+2. User authentication.
+3. User dashboard.
+4. Currency converter.
+5. Exchange-rate information.
+6. International transfer workflow.
+7. Recipient management.
+8. Transaction management.
+9. Transaction tracking.
+10. Fee comparison.
+11. Account settings.
+12. Security settings.
+13. Notifications.
+14. Transaction history.
+15. Statements and reports.
+16. Administrative dashboard.
+17. Backend architecture.
+18. Database architecture.
+19. Payment-provider integration layer.
+20. Testing infrastructure.
+21. Deployment configuration.
+22. Complete documentation.
+
+Every major section must have a real implementation.
+
+Do not create routes that display empty pages.
+
+Do not create buttons that do nothing.
+
+Do not display fake success messages for operations that have not actually happened.
+
+# 5. PUBLIC WEBSITE
+
+Create a complete professional public-facing website.
+
+Include:
+
+## Homepage
+
+A beautiful financial product landing page.
+
+Include:
+
+- Original brand logo.
+- Navigation.
+- Hero section.
+- International transfer calculator.
+- Explanation of how transfers work.
+- Supported currencies and corridors where actually configured.
+- Fee transparency.
+- Transfer tracking explanation.
+- Security information.
+- Frequently asked questions.
+- Footer.
+
+The homepage should immediately communicate the platform's purpose.
+
+The transfer calculator should be a functional application component, not a static illustration.
+
+## Additional public pages
+
+Create:
+
+- About.
+- How It Works.
+- Pricing and Fees.
+- Supported Currencies.
+- Security.
+- Help Center.
+- Contact.
+- Privacy Policy.
+- Terms of Service.
+- Cookie Policy.
+
+Legal documents must be clearly identified as draft templates requiring jurisdiction-specific legal review before commercial launch.
+
+Do not invent certifications, licenses, regulatory approvals, banking partnerships, or security guarantees.
+
+# 6. AUTHENTICATION AND USER ACCOUNTS
+
+Implement a complete authentication architecture.
+
+Include:
+
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Forgot password.
+- Password reset.
+- Session restoration.
+- Protected routes.
+- Secure session handling.
+- Account settings.
+- Profile editing.
+
+Registration should request only necessary information.
+
+Build a clean onboarding experience.
+
+Include optional additional account information where justified.
+
+Authentication must be implemented through a genuine authentication provider when credentials are configured.
+
+Do not create a fake authentication system that merely stores passwords in browser storage.
+
+Do not store passwords in plain text.
+
+Never expose authentication secrets.
+
+## Account types
+
+Prepare architecture for:
+
+- Personal accounts.
+- Business accounts.
+
+Business functionality can be introduced through appropriate role and account structures without unnecessarily complicating the initial user experience.
+
+## User profile
+
+Include:
+
+- Full name.
+- Email.
+- Profile image.
+- Country.
+- Preferred language.
+- Preferred currency.
+- Account creation date.
+- Verification status.
+- Account status.
+
+Sensitive profile fields must be protected.
+
+# 7. USER DASHBOARD
+
+Build an exceptionally polished financial dashboard.
+
+The dashboard should be the central user workspace.
+
+Include:
+
+### Account overview
+
+- Available account balance where a real account-balance provider exists.
+- Currency balances where supported.
+- Recent transactions.
+- Pending transfers.
+- Completed transfers.
+- Quick actions.
+
+### Quick actions
+
+- Send money.
+- Convert currency.
+- Add recipient.
+- View transactions.
+- Manage accounts.
+- View exchange rates.
+
+### Financial activity
+
+Display:
+
+- Recent transaction history.
+- Transaction status.
+- Currency.
+- Amount.
+- Recipient.
+- Date.
+- Reference.
+- Transfer type.
+
+### Dashboard analytics
+
+Include useful visualizations:
+
+- Monthly transfers.
+- Spending or outgoing transfer trends.
+- Currency conversion history.
+- Transfer distribution.
+
+Use charts only where they provide genuine value.
+
+Avoid misleading financial visualizations.
+
+Do not represent simulated data as actual account balances or actual financial activity.
+
+# 8. CURRENCY CONVERSION ENGINE
+
+This is one of the platform's central features.
+
+Build a functional currency conversion system.
+
+Support an extensible currency architecture.
+
+Each currency should have:
+
+- Currency code.
+- Currency name.
+- Symbol.
+- Decimal precision.
+- Availability status.
+- Relevant formatting rules.
+
+Do not hardcode currency lists throughout the application.
+
+Maintain a centralized currency registry or a database-backed configuration.
+
+Include popular international currencies such as:
+
+- USD.
+- EUR.
+- GBP.
+- KES.
+- NGN.
+- ZAR.
+- UGX.
+- TZS.
+- INR.
+- CAD.
+- AUD.
+- JPY.
+- CHF.
+- AED.
+
+This list must be configurable and must not imply that every currency is supported for actual transfers.
+
+## Currency converter interface
+
+Users should be able to:
+
+1. Select the sending currency.
+2. Enter the sending amount.
+3. Select the receiving currency.
+4. View the conversion rate.
+5. View applicable fees.
+6. View the final receiving amount.
+7. Reverse the currencies.
+8. Compare conversion options.
+
+Calculations must update appropriately.
+
+Use decimal-safe monetary arithmetic.
+
+Never use ordinary floating-point arithmetic as the authoritative financial calculation method.
+
+Use an appropriate decimal library or integer minor-unit representation.
+
+Handle currency-specific decimal precision correctly.
+
+## Exchange-rate architecture
+
+Build a provider-independent exchange-rate service.
+
+Prepare adapters for external rate providers.
+
+Possible providers may include:
+
+- Open Exchange Rates.
+- CurrencyAPI.
+- Frankfurter, where appropriate.
+- Other reputable exchange-rate providers.
+
+Do not assume free access or unrestricted commercial usage.
+
+Do not expose API keys in frontend code.
+
+Use server-side requests.
+
+Implement:
+
+- Rate caching.
+- Rate timestamps.
+- Provider identification.
+- Error handling.
+- Fallback handling.
+- Stale-rate detection.
+- Rate-source attribution.
+
+Clearly distinguish indicative exchange rates from executable transfer quotes.
+
+Never invent live exchange rates.
+
+If an API is unavailable, use clearly labeled demonstration rates and display that they are simulated.
+
+# 9. TRANSFER FEE COMPARISON
+
+Build a transparent fee calculation engine.
+
+For every transfer, show:
+
+- Sending amount.
+- Sending currency.
+- Exchange rate.
+- Transfer fee.
+- Payment method fee.
+- Other applicable fees.
+- Total cost.
+- Receiving amount.
+- Estimated delivery time.
+
+Where useful, support comparisons between available funding or delivery methods.
+
+For example:
+
+- Bank transfer.
+- Card funding.
+- Mobile money.
+- Supported local payment methods.
+
+Only display methods that are genuinely configured and supported.
+
+Do not fabricate fee comparisons against competing providers.
+
+Do not claim that the platform is cheaper than another service without verified data.
+
+Fees must be configurable through an appropriate server-side pricing system.
+
+Never scatter fee percentages throughout frontend components.
+
+# 10. INTERNATIONAL TRANSFER WORKFLOW
+
+This is the most important operational feature.
+
+Build a complete, multi-step transfer workflow.
+
+The process should feel like an actual financial product.
+
+## Step 1: Choose destination
+
+Select:
+
+- Destination country.
+- Receiving currency.
+- Delivery method where supported.
+
+## Step 2: Enter amount
+
+Choose whether the entered amount represents:
+
+- Amount being sent.
+- Amount the recipient should receive.
+
+Calculate the corresponding values.
+
+## Step 3: Select recipient
+
+Allow existing recipients to be selected.
+
+Allow new recipients to be added.
+
+## Step 4: Select funding method
+
+Prepare an extensible funding architecture.
+
+Possible methods:
+
+- Bank transfer.
+- Debit card.
+- Credit card where supported.
+- Mobile money.
+- Other configured providers.
+
+Do not collect or store raw card details.
+
+Use compliant payment-provider-hosted collection or tokenization.
+
+## Step 5: Review transfer
+
+Display a complete breakdown.
+
+Require the user to review the information.
+
+Show:
+
+- Recipient.
+- Sending amount.
+- Receiving amount.
+- Exchange rate.
+- Fees.
+- Delivery method.
+- Estimated delivery time.
+- Applicable conditions.
+
+## Step 6: Confirm transfer
+
+Use secure server-side transfer creation.
+
+Require appropriate authentication and authorization.
+
+Implement idempotency protection.
+
+Prevent duplicate transfer submissions.
+
+## Step 7: Track transfer
+
+Create a dedicated tracking page.
+
+Display the transfer lifecycle.
+
+Possible statuses:
+
+- Draft.
+- Awaiting payment.
+- Payment processing.
+- Funds received.
+- Compliance review.
+- Processing.
+- Sent to payout provider.
+- Completed.
+- Failed.
+- Cancelled.
+- Refunded.
+
+Only use statuses that match the actual provider response and internal transaction state.
+
+Never automatically label an unprocessed transfer as completed.
+
+# 11. TRANSACTION TRACKING
+
+Build a professional transaction tracking system.
+
+Every transfer should have:
+
+- Unique internal identifier.
+- Human-readable reference.
+- Sending amount.
+- Receiving amount.
+- Sending currency.
+- Receiving currency.
+- Recipient.
+- Exchange rate.
+- Fee breakdown.
+- Creation date.
+- Updated date.
+- Estimated arrival.
+- Actual completion date where applicable.
+- Current status.
+
+Create a clear timeline interface.
+
+Allow users to open any transaction and inspect its history.
+
+Maintain a transaction event history.
+
+Events should be created server-side and protected from unauthorized modification.
+
+Use webhook events from payment partners where available.
+
+Verify webhook signatures.
+
+Handle duplicate webhook delivery.
+
+Do not trust the frontend to determine transaction status.
+
+# 12. RECIPIENT MANAGEMENT
+
+Build a complete recipient management system.
+
+Users should be able to:
+
+- Add recipients.
+- Edit recipients.
+- Remove recipients.
+- View recipients.
+- Search recipients.
+- Select recipients during transfers.
+- Save preferred recipients.
+
+Recipient information may include:
+
+- Full name.
+- Country.
+- Currency.
+- Bank name.
+- Account number or supported account identifier.
+- Routing details where applicable.
+- Delivery method.
+- Recipient nickname.
+
+Do not request irrelevant information.
+
+Use country-specific recipient fields.
+
+For example, bank-account requirements differ between countries.
+
+Do not assume that one universal bank-account form is suitable for every destination.
+
+Sensitive recipient information must be protected using appropriate encryption and access controls.
+
+Mask sensitive information when displayed.
+
+# 13. TRANSACTION HISTORY AND STATEMENTS
+
+Create a comprehensive transaction history.
+
+Include:
+
+- Search.
+- Date filtering.
+- Currency filtering.
+- Status filtering.
+- Transaction type filtering.
+- Sorting.
+- Pagination.
+
+Allow users to open transaction details.
+
+Prepare downloadable statements in appropriate formats such as PDF and CSV.
+
+Statements must be generated from authorized server-side data.
+
+Prevent users from accessing another person's transactions.
+
+# 14. ACCOUNT AND CURRENCY MANAGEMENT
+
+Prepare a flexible account architecture.
+
+Users should be able to view their configured currency accounts and associated balances when a real financial account provider is integrated.
+
+Support the concept of multiple currency balances.
+
+However, do not create fictional withdrawable balances.
+
+In demonstration mode, clearly identify simulated balances.
+
+In production, account balances must come from the authoritative financial ledger or provider integration.
+
+Build a proper internal double-entry ledger architecture where actual financial accounting is required.
+
+The ledger must support:
+
+- Debit entries.
+- Credit entries.
+- Currency-specific amounts.
+- Transaction references.
+- Reconciliation.
+- Immutable accounting events.
+- Appropriate balance calculations.
+
+Never allow users to directly edit their financial balance.
+
+Never calculate real account balances from frontend state.
+
+# 15. NOTIFICATIONS
+
+Create a comprehensive notification system.
+
+Include:
+
+- Transfer created.
+- Payment received.
+- Transfer processing.
+- Transfer completed.
+- Transfer failed.
+- Transfer cancelled.
+- Important account notifications.
+- Security notifications.
+
+Implement an in-app notification center.
+
+Prepare email notification integration.
+
+Allow users to manage notification preferences.
+
+Do not claim an email was sent unless the email provider confirms it.
+
+# 16. ADMINISTRATIVE DASHBOARD
+
+Build a separate, protected administration interface.
+
+This must not be accessible to ordinary users.
+
+Admin access must be granted through secure server-controlled roles.
+
+Never allow someone to become an administrator by modifying frontend state or editing their browser storage.
+
+Include:
+
+### Overview
+
+- User totals.
+- Registered accounts.
+- Transfer totals.
+- Pending transfers.
+- Failed transfers.
+- Transfer activity.
+- Operational alerts.
+
+### User management
+
+- Search users.
+- View account information.
+- View verification status.
+- View account status.
+- Suspend or restrict accounts where authorized.
+
+### Transfer management
+
+- Search transfers.
+- View transaction details.
+- Inspect transaction events.
+- View provider references.
+- Investigate failures.
+- Review reconciliation information.
+
+### Configuration
+
+Where appropriate, manage:
+
+- Supported currencies.
+- Supported corridors.
+- Configured providers.
+- Pricing rules.
+- Transfer limits.
+- Operational settings.
+
+Sensitive configuration must be server-side.
+
+All privileged administrative actions must be audited.
+
+Never expose administrative functionality through public API endpoints without proper authorization.
+
+# 17. BACKEND AND DATABASE ARCHITECTURE
+
+Do not build the application as a frontend-only demonstration.
+
+Prepare a genuine backend architecture.
+
+Use a properly structured relational database.
+
+Design the schema before implementing the business logic.
+
+Suggested entities:
+
+- users.
+- profiles.
+- accounts.
+- account_balances.
+- currencies.
+- recipients.
+- transfer_quotes.
+- transfers.
+- transfer_events.
+- ledger_accounts.
+- ledger_entries.
+- funding_methods.
+- payment_attempts.
+- payment_provider_events.
+- exchange_rates.
+- pricing_rules.
+- notifications.
+- user_sessions where necessary.
+- audit_logs.
+- supported_corridors.
+- provider_configurations.
+- verification_records.
+
+Adjust this schema where appropriate.
+
+Do not create unnecessary tables.
+
+Use proper relationships and constraints.
+
+Use UUIDs or suitable secure identifiers.
+
+Use timestamps consistently.
+
+Add indexes based on actual query patterns.
+
+Create database migrations.
+
+Document the schema.
+
+## Database security
+
+Implement:
+
+- Row Level Security where using Supabase.
+- Least-privilege database access.
+- Server-side authorization.
+- Appropriate ownership checks.
+- Restricted service-role access.
+- Secure database connection handling.
+
+Never expose a privileged database key in client-side code.
+
+Never rely exclusively on frontend route protection.
+
+Every sensitive database operation must be protected at the server or database level.
+
+# 18. PAYMENT AND FINANCIAL PROVIDER INTEGRATIONS
+
+Build a provider-independent integration architecture.
+
+The application should be prepared for actual financial integrations without making the entire product dependent on one provider.
+
+Create clearly separated interfaces and adapters for:
+
+- Exchange-rate providers.
+- Payment collection providers.
+- International payout providers.
+- Banking providers.
+- Mobile-money providers.
+- Identity verification providers.
+- Email providers.
+- Fraud and risk services.
+
+Potential integration candidates should be researched for the intended operating countries and supported corridors.
+
+Examples to investigate include:
+
+- Wise Platform, where available and approved.
+- Thunes.
+- Currencycloud.
+- Onafriq.
+- Flutterwave.
+- Paystack.
+- M-Pesa Daraja, where applicable.
+- Other appropriately licensed providers.
+
+These are integration candidates, not assumed available partnerships.
+
+Verify each provider's API documentation, eligibility requirements, commercial access, supported countries, and regulatory requirements before implementing production claims.
+
+## Important API instruction
+
+If you genuinely need API credentials or external services:
+
+FIRST:
+
+1. Identify the exact API or service required.
+2. Explain why it is necessary.
+3. Explain whether a free or sandbox option exists.
+4. Explain whether it is optional or essential.
+5. Identify which environment variable is required.
+6. Explain where the user can obtain it.
+
+Ask me for the necessary credentials only when they are genuinely required.
+
+Do not invent API keys.
+
+Do not fabricate successful API responses.
+
+Do not wait for external credentials before building the rest of the application.
+
+Continue implementing all features that can be built independently.
+
+## Provider abstraction
+
+Implement interfaces such as:
+
+- ExchangeRateProvider.
+- PaymentCollectionProvider.
+- PayoutProvider.
+- IdentityVerificationProvider.
+- NotificationProvider.
+
+Keep provider-specific code separate.
+
+This must allow a future provider to be added without rewriting the entire application.
+
+## Demonstration mode
+
+The application must run locally even when no external financial APIs are configured.
+
+Create a clearly identified DEMO MODE.
+
+In demo mode:
+
+- Users can register in a configured local/demo authentication environment.
+- Users can explore the dashboard.
+- Users can calculate conversions using explicitly simulated rates.
+- Users can create simulated recipients.
+- Users can create simulated transfers.
+- Users can follow simulated transaction timelines.
+- Users can view simulated statements.
+- Users can explore administrative functionality if granted a demo administrator role.
+
+Clearly identify simulated data.
+
+Never describe simulated transfers as actual payments.
+
+Never accept actual customer funds in demo mode.
+
+Never collect real identity documents or sensitive financial credentials in an unconfigured demo environment.
+
+Do not build fake financial infrastructure that could be mistaken for a live service.
+
+# 19. FINANCIAL SECURITY AND REGULATORY REQUIREMENTS
+
+This is a financial application.
+
+Security must be considered from the beginning, not added at the end.
+
+Implement appropriate security controls.
+
+## Authentication security
+
+- Secure session handling.
+- Password hashing through a trusted authentication provider.
+- Email verification.
+- Password reset protection.
+- Session expiration.
+- Account access checks.
+- Appropriate multi-factor authentication support.
+- Protection against brute-force attempts.
+
+## Authorization
+
+Implement role-based access control.
+
+Possible roles:
+
+- Customer.
+- Support agent.
+- Compliance reviewer.
+- Administrator.
+
+Use least privilege.
+
+A user must never be able to access another user's account or financial records.
+
+## API security
+
+- Validate every request.
+- Validate every response where appropriate.
+- Apply rate limiting.
+- Enforce authorization on every protected operation.
+- Use CSRF protections where applicable.
+- Prevent injection attacks.
+- Protect against IDOR.
+- Protect against mass assignment.
+- Use safe error responses.
+- Restrict CORS appropriately.
+- Avoid exposing internal implementation details.
+
+## Financial operation security
+
+- Use idempotency keys.
+- Use atomic database transactions.
+- Enforce monetary precision.
+- Prevent duplicate payment execution.
+- Prevent unauthorized balance modification.
+- Record financial events.
+- Maintain immutable audit trails.
+- Verify provider webhooks.
+- Reconcile external transactions.
+- Handle timeouts and retries safely.
+- Implement appropriate transaction state machines.
+
+## Sensitive information
+
+Never expose:
+
+- API secrets.
+- Service-role keys.
+- Database credentials.
+- Private signing keys.
+- Payment-provider secrets.
+- Internal security tokens.
+- Passwords.
+- Full sensitive banking details.
+
+Never place secrets in:
+
+- React components.
+- Client-side JavaScript.
+- Public environment variables.
+- GitHub repositories.
+- Public configuration files.
+
+Use environment variables and secure deployment configuration.
+
+Use .env.example with placeholder variable names only.
+
+## KYC and AML architecture
+
+Prepare the platform for proper identity verification and compliance integrations.
+
+Include configurable workflows for:
+
+- Customer identification.
+- Identity verification.
+- Risk screening.
+- Transaction monitoring.
+- Sanctions screening.
+- Suspicious activity escalation.
+- Compliance review.
+- Account restrictions.
+
+Do not implement fake verification badges.
+
+Do not claim compliance with financial regulations simply because screens exist.
+
+Actual financial operations must remain disabled until the necessary regulatory, provider, and compliance requirements have been met.
+
+Do not design the application to bypass KYC, AML, sanctions screening, licensing, or other applicable legal requirements.
+
+Clearly distinguish development, sandbox, and production environments.
+
+# 20. API DESIGN
+
+Create a clean, consistent backend API.
+
+Use appropriate endpoints or server actions.
+
+Organize operations around:
+
+- Authentication.
+- Profiles.
+- Currency information.
+- Exchange rates.
+- Transfer quotes.
+- Transfers.
+- Recipients.
+- Transaction history.
+- Notifications.
+- Statements.
+- Administrative operations.
+
+Use appropriate HTTP methods.
+
+Use structured responses.
+
+Use consistent error codes.
+
+Validate inputs using schemas.
+
+Never expose database implementation details unnecessarily.
+
+Document the API.
+
+Ensure financial calculations and transfer decisions happen on the trusted server.
+
+# 21. STORAGE ARCHITECTURE
+
+Prepare storage for future functionality.
+
+Possible stored resources:
+
+- Profile images.
+- Generated statements.
+- Appropriate transaction documents.
+- Verification-provider references.
+
+Use private storage for sensitive files.
+
+Use signed URLs where appropriate.
+
+Implement file size and MIME-type restrictions.
+
+Do not store sensitive identity documents unnecessarily.
+
+Prefer storing verification references and statuses from an appropriate external provider rather than collecting sensitive documents directly.
+
+The application should function without storage credentials for features that do not require storage.
+
+Provide a clear configuration guide.
+
+# 22. FRONTEND EXPERIENCE AND RESPONSIVENESS
+
+Create an exceptional responsive interface.
+
+Support:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Do not simply compress desktop layouts.
+
+Redesign complex tables, charts, forms, and navigation for smaller screens.
+
+Use appropriate mobile navigation.
+
+Ensure financial amounts are readable.
+
+Ensure important actions remain accessible.
+
+Avoid horizontal scrolling wherever possible.
+
+Use appropriate touch target sizes.
+
+Test narrow mobile screens.
+
+Create complete interface states:
+
+- Loading.
+- Empty.
+- Error.
+- Success.
+- Disabled.
+- Pending.
+- Processing.
+- Completed.
+- Failed.
+
+Use skeleton loading where appropriate.
+
+Provide clear confirmation dialogs for sensitive operations.
+
+Make error messages understandable.
+
+Never make users guess what happened to their money.
+
+# 23. PERFORMANCE AND LIGHTWEIGHT ENGINEERING
+
+The application must be as lightweight and fast as reasonably possible.
+
+I want excellent performance without sacrificing visual quality or functionality.
+
+Prioritize:
+
+- Server-side rendering where beneficial.
+- Efficient client-side rendering.
+- Code splitting.
+- Lazy loading.
+- Dynamic imports.
+- Image optimization.
+- Modern image formats.
+- Efficient database queries.
+- Pagination.
+- Caching.
+- Reusable components.
+- Minimal dependencies.
+- Optimized CSS.
+- Small JavaScript bundles.
+
+Do not load unnecessary libraries on every page.
+
+Do not send sensitive or unnecessary data to the browser.
+
+Do not repeatedly fetch the same information.
+
+Use caching carefully.
+
+Financially sensitive information must never be served from an unsafe shared cache.
+
+Optimize API requests.
+
+Avoid expensive rendering patterns.
+
+Avoid unnecessary animations.
+
+Avoid huge dashboard components.
+
+Keep the application responsive on ordinary laptops and smartphones.
+
+Use profiling and performance measurements rather than making unsupported performance claims.
+
+Target strong Core Web Vitals and a professional Lighthouse performance score.
+
+# 24. CONFIGURATION AND NO-HARDCODING REQUIREMENTS
+
+This requirement is extremely important.
+
+Do not hardcode configuration throughout the application.
+
+Centralize:
+
+- Application name.
+- Branding.
+- Supported currencies.
+- Supported corridors.
+- Provider configuration.
+- Fee rules.
+- Transfer limits.
+- Exchange-rate configuration.
+- Environment settings.
+- Feature flags.
+- Contact information.
+- Social links.
+- Application URLs.
+- Notification settings.
+
+Use typed configuration.
+
+Use environment variables for deployment-specific values.
+
+Never place secret values in public configuration.
+
+Use database-backed settings where administrative management is genuinely required.
+
+Do not hardcode API responses or fake provider results as live data.
+
+Demo fixtures must be clearly separated from production data.
+
+The application should be easy to customize without modifying dozens of components.
+
+# 25. ERROR HANDLING AND RELIABILITY
+
+Implement comprehensive error handling.
+
+Handle:
+
+- Authentication errors.
+- Database connection failures.
+- Invalid requests.
+- Unsupported currencies.
+- Exchange-rate provider outages.
+- Payment provider failures.
+- Network interruptions.
+- Transfer timeouts.
+- Duplicate requests.
+- Invalid recipient details.
+- Storage errors.
+- Permission failures.
+
+Never silently ignore important errors.
+
+Never display raw server stack traces to customers.
+
+Use proper logging.
+
+Use safe, understandable messages.
+
+Build recovery mechanisms.
+
+A failed provider request must not automatically create a completed transfer.
+
+A network timeout must not cause duplicate money movement.
+
+Design financial workflows to be safe under retries and partial failures.
+
+# 26. ADMINISTRATION, MONITORING AND AUDITING
+
+Create proper operational visibility.
+
+Include:
+
+- Administrative audit logs.
+- Provider integration status.
+- Failed operation logs.
+- Transfer event history.
+- Error monitoring hooks.
+- Reconciliation status.
+- System health indicators.
+
+Do not expose internal monitoring details to ordinary customers.
+
+Prepare integrations for appropriate error monitoring services without making them mandatory for local development.
+
+# 27. SEO AND PUBLIC CONTENT
+
+Implement:
+
+- Page metadata.
+- Search engine titles.
+- Meta descriptions.
+- Open Graph information.
+- Social sharing metadata.
+- Canonical URLs.
+- robots.txt.
+- sitemap.xml.
+- Structured data where appropriate.
+- Semantic HTML.
+
+Ensure the public website is discoverable.
+
+Private dashboard pages must not be indexed.
+
+Do not expose private user information through metadata or public rendering.
+
+# 28. GITHUB AND PROJECT ORGANIZATION
+
+The project must be suitable for a professional GitHub repository.
+
+Create a clean, logical folder structure.
+
+Use a reasonable separation of:
+
+- Application routes.
+- UI components.
+- Feature modules.
+- Backend services.
+- Database.
+- Provider integrations.
+- Validation.
+- Types.
+- Utilities.
+- Configuration.
+- Tests.
+- Documentation.
+
+Do not put the entire application into one file.
+
+Do not create hundreds of tiny files without justification.
+
+Do not duplicate business logic.
+
+Use clear names.
+
+Use reusable components.
+
+Use consistent conventions.
+
+Include:
+
+- README.md.
+- .gitignore.
+- .env.example.
+- LICENSE.
+- Database migrations.
+- Seed scripts.
+- Testing configuration.
+- Deployment configuration.
+
+Do not commit secrets, local databases, generated private data, or environment files.
+
+# 29. LOCAL DEVELOPMENT AND VS CODE EXPERIENCE
+
+I must be able to download or clone the project, open it in Visual Studio Code, install dependencies, configure the environment, and start working immediately.
+
+The project must have straightforward local development instructions.
+
+Provide a complete package.json.
+
+Provide all required scripts.
+
+At minimum, include appropriate commands for:
+
+- Development.
+- Production build.
+- Production start.
+- Type checking.
+- Linting.
+- Testing.
+- Database migrations.
+- Database seeding where applicable.
+
+Create a clear local development mode.
+
+If external backend credentials are not supplied, provide a clearly labeled local/demo configuration that allows the application to run without pretending to connect to a live financial provider.
+
+Do not make the application depend on undocumented environment variables.
+
+Provide a complete .env.example.
+
+Document every required environment variable.
+
+Clearly distinguish:
+
+1. Required for local demo.
+2. Required for connected development.
+3. Required for production.
+4. Optional integrations.
+
+Do not require users to purchase services just to run the basic project locally.
+
+# 30. COMPLETE README DOCUMENTATION
+
+Create an exceptionally detailed README.md.
+
+This is mandatory.
+
+The README should include:
+
+1. Project name.
+2. Project overview.
+3. Product objectives.
+4. Main features.
+5. Screenshots section.
+6. Technology stack.
+7. Architecture overview.
+8. Folder structure.
+9. Prerequisites.
+10. Installation instructions.
+11. Local setup.
+12. Environment variables.
+13. Database setup.
+14. Database migrations.
+15. Demo data seeding.
+16. Authentication configuration.
+17. Storage configuration.
+18. Exchange-rate API configuration.
+19. Payment-provider integration.
+20. Running tests.
+21. Production build.
+22. VS Code workflow.
+23. GitHub setup.
+24. Vercel deployment.
+25. Netlify deployment.
+26. Security practices.
+27. Financial integration limitations.
+28. Troubleshooting.
+29. Development guidelines.
+30. Future expansion.
+
+Include exact terminal commands.
+
+Explain where commands should be executed.
+
+Explain how to configure each required environment variable.
+
+Explain how to run the application without external API keys.
+
+Explain how to switch from demo mode to connected development.
+
+Explain which features are simulated and which features require real providers.
+
+Do not create a README containing generic instructions that do not match the actual project.
+
+# 31. DEPLOYMENT TO VERCEL AND NETLIFY
+
+Prepare the application for straightforward deployment.
+
+Vercel should be the primary deployment target if Next.js is selected.
+
+Prepare Netlify compatibility where the chosen framework and required features support it.
+
+Include:
+
+- Production build configuration.
+- Environment variable documentation.
+- Routing configuration.
+- Security headers.
+- Asset handling.
+- Caching configuration.
+- Database connection instructions.
+- Production error handling.
+- Deployment verification.
+
+Ensure that the application does not rely on local file paths or a development-only server.
+
+Never expose secrets in deployment logs or client bundles.
+
+Document the exact deployment process.
+
+The production application must be testable after deployment.
+
+Do not claim deployment has occurred unless it has actually occurred.
+
+# 32. TESTING AND VERIFICATION
+
+Do not stop after writing code.
+
+Actually run the available checks.
+
+Test:
+
+- Project installation.
+- Development startup.
+- Production build.
+- TypeScript.
+- Linting.
+- Authentication flows.
+- Authorization.
+- Currency conversion.
+- Decimal precision.
+- Fee calculations.
+- Recipient management.
+- Transfer creation.
+- Idempotency.
+- Transaction tracking.
+- Transaction history.
+- Administrative access.
+- Database permissions.
+- API validation.
+- Responsive layouts.
+- Empty states.
+- Error states.
+- External links.
+
+Write automated tests for financial calculations.
+
+Test important edge cases, including:
+
+- Zero amounts.
+- Negative amounts.
+- Extremely large amounts.
+- Excessive decimal precision.
+- Unsupported currencies.
+- Missing exchange rates.
+- Expired quotes.
+- Duplicate transfer requests.
+- Invalid recipients.
+- Provider timeouts.
+- Duplicate webhook events.
+- Unauthorized account access.
+
+Test the actual production build.
+
+Do not claim that an operation works if it has not been tested.
+
+Fix discovered issues rather than hiding them.
+
+Never disable TypeScript strictness or remove tests just to make the build pass.
+
+# 33. DEVELOPMENT EXECUTION: BUILD EVERYTHING IN ONE CONTINUOUS PROJECT
+
+I am explicitly asking you to build the complete application using this single master instruction.
+
+Do not stop after producing a concept.
+
+Do not stop after producing a design.
+
+Do not stop after creating the homepage.
+
+Do not stop after creating a dashboard mockup.
+
+Do not stop after establishing the folder structure.
+
+Do not merely explain how the application could be built.
+
+Actually build the application.
+
+You should plan the implementation internally and execute the complete project in a logical sequence.
+
+You may organize your own implementation into internal development stages, but do not require me to approve each stage.
+
+Proceed autonomously through the entire build.
+
+Make sensible engineering decisions.
+
+If one feature depends on an unavailable external API, build its complete integration architecture and a clearly identified demonstration implementation.
+
+Continue with every other feature.
+
+Do not abandon the application because one API key is unavailable.
+
+If you reach a genuine limitation imposed by the development environment, explain precisely what is missing and complete everything else that can be completed.
+
+## API and credential questions
+
+If an API is genuinely required, ask me for the relevant API credentials or access details.
+
+However, do not interrupt the entire development process unnecessarily.
+
+Build all independent functionality first.
+
+Use sandbox credentials only where officially provided.
+
+Never invent credentials.
+
+Never use real customer funds during development.
+
+Never expose sensitive credentials.
+
+## Code generation rules
+
+Write clean, pure, maintainable code.
+
+Use proper separation of concerns.
+
+Use reusable components.
+
+Use strongly typed data.
+
+Use clear interfaces.
+
+Use appropriate error handling.
+
+Avoid duplicated code.
+
+Avoid unnecessary abstractions.
+
+Avoid massive components.
+
+Avoid excessive comments that simply repeat the code.
+
+Write comments where they genuinely explain important decisions.
+
+Do not use any as a shortcut for proper types.
+
+Do not use placeholder implementations for critical business logic.
+
+Do not use fake financial operations.
+
+Do not silently replace failed integrations with fabricated success responses.
+
+Inspect existing files before changing them.
+
+Preserve working code.
+
+Provide complete, functional files.
+
+Do not leave missing imports or undefined functions.
+
+Do not reference files that have not been created.
+
+Do not use inconsistent dependency versions.
+
+Verify that all scripts work.
+
+# 34. DEFINITION OF COMPLETION
+
+The project is complete only when all the following are satisfied:
+
+- Original brand identity implemented.
+- Public website completed.
+- Responsive application completed.
+- Authentication implemented.
+- Protected user dashboard implemented.
+- Currency conversion implemented.
+- Exchange-rate provider architecture implemented.
+- Fee calculation implemented.
+- Recipient management implemented.
+- Transfer workflow implemented.
+- Transaction tracking implemented.
+- Transaction history implemented.
+- Notifications implemented.
+- Database schema implemented.
+- Database migrations provided.
+- Backend operations implemented.
+- Provider integration architecture implemented.
+- Demonstration mode functional.
+- Administrative interface implemented.
+- Role-based access implemented.
+- Security measures implemented.
+- Sensitive data protected.
+- Financial calculations tested.
+- Error handling implemented.
+- Responsive layouts tested.
+- Performance optimized.
+- README completed.
+- GitHub repository structure prepared.
+- VS Code local development instructions completed.
+- Vercel deployment prepared.
+- Netlify deployment prepared where supported.
+- Production build verified.
+
+Any unavailable production integrations must be explicitly documented.
+
+Do not misrepresent the product's operational or regulatory status.
+
+# 35. FINAL EXPECTATION
+
+I want the finished product to look and feel like a serious, premium, internationally competitive fintech application.
+
+The quality must extend across:
+
+- Visual design.
+- User experience.
+- Financial calculations.
+- Backend engineering.
+- Database architecture.
+- Authentication.
+- Security.
+- Performance.
+- Responsiveness.
+- Reliability.
+- Maintainability.
+- Documentation.
+- Deployment.
+
+I want a product that is beautiful without being heavy, sophisticated without being confusing, and powerful without being cluttered.
+
+The code must be clean, understandable, reusable, and professionally organized.
+
+The application must run locally through VS Code and be straightforward to push to GitHub and deploy.
+
+It should be possible to connect real external services later without rebuilding the entire application.
+
+Most importantly, never confuse a beautiful demonstration with a functioning financial system.
+
+Build the complete product foundation with honest, testable functionality and a safe path toward real financial integrations.
+
+Take as much time as necessary within your available development environment to produce the strongest possible result.
+
+Do not rush.
+
+Do not omit important features merely to finish quickly.
+
+Do not claim perfection without verification.
+
+Your objective is not to produce the fastest implementation.
+
+Your objective is to produce the best complete implementation you can reasonably engineer.
+
+BEGIN BUILDING THE COMPLETE APPLICATION NOW.

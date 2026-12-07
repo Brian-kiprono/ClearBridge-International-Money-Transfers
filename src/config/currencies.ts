@@ -1,0 +1,216 @@
+import type { CurrencyAvailability, CurrencyDefinition } from './platform';
+
+type CurrencyTuple = [
+  code: string,
+  name: string,
+  symbol: string,
+  decimals: number,
+  country: string,
+  countryCode: string,
+  availability: CurrencyAvailability,
+  supportsSend: boolean,
+  supportsReceive: boolean,
+  usdRate: string,
+];
+
+// Comprehensive ISO 4217 World Currency Catalog with indicative USD reference rates for Demo Mode
+const CURRENCY_CATALOG: CurrencyTuple[] = [
+  // Major Global Reserve & Primary Corridors
+  ['USD', 'US Dollar', '$', 2, 'United States', 'US', 'active', true, true, '1.000000'],
+  ['EUR', 'Euro', '€', 2, 'Eurozone', 'DE', 'active', true, true, '0.921400'],
+  ['GBP', 'British Pound', '£', 2, 'United Kingdom', 'GB', 'active', true, true, '0.788500'],
+  ['CAD', 'Canadian Dollar', 'CA$', 2, 'Canada', 'CA', 'active', true, true, '1.389000'],
+  ['AUD', 'Australian Dollar', 'A$', 2, 'Australia', 'AU', 'active', true, true, '1.534000'],
+  ['CHF', 'Swiss Franc', 'CHF', 2, 'Switzerland', 'CH', 'active', true, true, '0.881500'],
+  ['JPY', 'Japanese Yen', '¥', 0, 'Japan', 'JP', 'active', true, true, '152.800000'],
+  ['CNY', 'Chinese Yuan', '¥', 2, 'China', 'CN', 'active', true, true, '7.245000'],
+  ['HKD', 'Hong Kong Dollar', 'HK$', 2, 'Hong Kong', 'HK', 'active', true, true, '7.781000'],
+  ['SGD', 'Singapore Dollar', 'S$', 2, 'Singapore', 'SG', 'active', true, true, '1.341000'],
+  ['NZD', 'New Zealand Dollar', 'NZ$', 2, 'New Zealand', 'NZ', 'active', true, true, '1.682000'],
+
+  // Africa
+  ['KES', 'Kenyan Shilling', 'KSh', 2, 'Kenya', 'KE', 'active', true, true, '129.450000'],
+  ['NGN', 'Nigerian Naira', '₦', 2, 'Nigeria', 'NG', 'active', true, true, '1542.000000'],
+  ['ZAR', 'South African Rand', 'R', 2, 'South Africa', 'ZA', 'active', true, true, '18.140000'],
+  ['UGX', 'Ugandan Shilling', 'USh', 0, 'Uganda', 'UG', 'active', true, true, '3710.000000'],
+  ['TZS', 'Tanzanian Shilling', 'TSh', 0, 'Tanzania', 'TZ', 'active', true, true, '2645.000000'],
+  ['GHS', 'Ghanaian Cedi', 'GH₵', 2, 'Ghana', 'GH', 'active', true, true, '15.400000'],
+  ['RWF', 'Rwandan Franc', 'FRw', 0, 'Rwanda', 'RW', 'active', true, true, '1365.000000'],
+  ['EGP', 'Egyptian Pound', 'E£', 2, 'Egypt', 'EG', 'active', true, true, '49.350000'],
+  ['MAD', 'Moroccan Dirham', 'MAD', 2, 'Morocco', 'MA', 'active', true, true, '9.920000'],
+  ['ETB', 'Ethiopian Birr', 'Br', 2, 'Ethiopia', 'ET', 'indicative_only', false, true, '122.500000'],
+  ['TND', 'Tunisian Dinar', 'DT', 3, 'Tunisia', 'TN', 'indicative_only', false, true, '3.125000'],
+  ['DZD', 'Algerian Dinar', 'DA', 2, 'Algeria', 'DZ', 'indicative_only', false, true, '133.800000'],
+  ['XOF', 'West African CFA Franc', 'CFA', 0, 'WAEMU', 'SN', 'active', true, true, '604.400000'],
+  ['XAF', 'Central African CFA Franc', 'FCFA', 0, 'CEMAC', 'CM', 'active', true, true, '604.400000'],
+  ['BWP', 'Botswana Pula', 'P', 2, 'Botswana', 'BW', 'indicative_only', false, true, '13.650000'],
+  ['MUR', 'Mauritian Rupee', '₨', 2, 'Mauritius', 'MU', 'indicative_only', false, true, '46.300000'],
+  ['NAD', 'Namibian Dollar', 'N$', 2, 'Namibia', 'NA', 'indicative_only', false, true, '18.140000'],
+  ['ZMW', 'Zambian Kwacha', 'ZK', 2, 'Zambia', 'ZM', 'indicative_only', false, true, '26.850000'],
+  ['MWK', 'Malawian Kwacha', 'MK', 2, 'Malawi', 'MW', 'indicative_only', false, true, '1734.000000'],
+  ['MZN', 'Mozambican Metical', 'MT', 2, 'Mozambique', 'MZ', 'indicative_only', false, true, '63.900000'],
+  ['AOA', 'Angolan Kwanza', 'Kz', 2, 'Angola', 'AO', 'indicative_only', false, true, '912.000000'],
+  ['BIF', 'Burundian Franc', 'FBu', 0, 'Burundi', 'BI', 'indicative_only', false, true, '2910.000000'],
+  ['CDF', 'Congolese Franc', 'FC', 2, 'DR Congo', 'CD', 'indicative_only', false, true, '2840.000000'],
+  ['CVE', 'Cape Verdean Escudo', '$', 2, 'Cabo Verde', 'CV', 'indicative_only', false, true, '101.600000'],
+  ['DJF', 'Djiboutian Franc', 'Fdj', 0, 'Djibouti', 'DJ', 'indicative_only', false, true, '177.720000'],
+  ['ERN', 'Eritrean Nakfa', 'Nfk', 2, 'Eritrea', 'ER', 'indicative_only', false, true, '15.000000'],
+  ['GMD', 'Gambian Dalasi', 'D', 2, 'Gambia', 'GM', 'indicative_only', false, true, '70.500000'],
+  ['GNF', 'Guinean Franc', 'FG', 0, 'Guinea', 'GN', 'indicative_only', false, true, '8620.000000'],
+  ['KMF', 'Comorian Franc', 'CF', 0, 'Comoros', 'KM', 'indicative_only', false, true, '453.300000'],
+  ['LRD', 'Liberian Dollar', 'L$', 2, 'Liberia', 'LR', 'indicative_only', false, true, '188.000000'],
+  ['LSL', 'Lesotho Loti', 'L', 2, 'Lesotho', 'LS', 'indicative_only', false, true, '18.140000'],
+  ['LYD', 'Libyan Dinar', 'LD', 3, 'Libya', 'LY', 'indicative_only', false, true, '4.840000'],
+  ['MGA', 'Malagasy Ariary', 'Ar', 2, 'Madagascar', 'MG', 'indicative_only', false, true, '4620.000000'],
+  ['MRU', 'Mauritanian Ouguiya', 'UM', 2, 'Mauritania', 'MR', 'indicative_only', false, true, '39.800000'],
+  ['SCR', 'Seychellois Rupee', '₨', 2, 'Seychelles', 'SC', 'indicative_only', false, true, '13.950000'],
+  ['SDG', 'Sudanese Pound', 'SDG', 2, 'Sudan', 'SD', 'indicative_only', false, true, '601.500000'],
+  ['SLE', 'Sierra Leonean Leone', 'Le', 2, 'Sierra Leone', 'SL', 'indicative_only', false, true, '22.650000'],
+  ['SOS', 'Somali Shilling', 'Sh', 2, 'Somalia', 'SO', 'indicative_only', false, true, '571.000000'],
+  ['SSP', 'South Sudanese Pound', 'SS£', 2, 'South Sudan', 'SS', 'indicative_only', false, true, '3250.000000'],
+  ['STN', 'São Tomé & Príncipe Dobra', 'Db', 2, 'São Tomé & Príncipe', 'ST', 'indicative_only', false, true, '22.580000'],
+  ['SZL', 'Swazi Lilangeni', 'E', 2, 'Eswatini', 'SZ', 'indicative_only', false, true, '18.140000'],
+
+  // Europe (Non-Euro)
+  ['SEK', 'Swedish Krona', 'kr', 2, 'Sweden', 'SE', 'active', true, true, '10.640000'],
+  ['NOK', 'Norwegian Krone', 'kr', 2, 'Norway', 'NO', 'active', true, true, '10.920000'],
+  ['DKK', 'Danish Krone', 'kr', 2, 'Denmark', 'DK', 'active', true, true, '6.872000'],
+  ['PLN', 'Polish Złoty', 'zł', 2, 'Poland', 'PL', 'active', true, true, '4.015000'],
+  ['CZK', 'Czech Koruna', 'Kč', 2, 'Czechia', 'CZ', 'active', true, true, '23.380000'],
+  ['HUF', 'Hungarian Forint', 'Ft', 2, 'Hungary', 'HU', 'active', true, true, '376.500000'],
+  ['RON', 'Romanian Leu', 'lei', 2, 'Romania', 'RO', 'active', true, true, '4.585000'],
+  ['BGN', 'Bulgarian Lev', 'лв', 2, 'Bulgaria', 'BG', 'active', true, true, '1.802000'],
+  ['ISK', 'Icelandic Króna', 'kr', 0, 'Iceland', 'IS', 'indicative_only', false, true, '137.800000'],
+  ['TRY', 'Turkish Lira', '₺', 2, 'Turkey', 'TR', 'active', true, true, '34.450000'],
+  ['UAH', 'Ukrainian Hryvnia', '₴', 2, 'Ukraine', 'UA', 'indicative_only', false, true, '41.350000'],
+  ['RSD', 'Serbian Dinar', 'din', 2, 'Serbia', 'RS', 'indicative_only', false, true, '107.900000'],
+  ['BAM', 'Bosnia-Herzegovina Convertible Mark', 'KM', 2, 'Bosnia & Herzegovina', 'BA', 'indicative_only', false, true, '1.802000'],
+  ['ALL', 'Albanian Lek', 'L', 2, 'Albania', 'AL', 'indicative_only', false, true, '91.400000'],
+  ['MKD', 'Macedonian Denar', 'ден', 2, 'North Macedonia', 'MK', 'indicative_only', false, true, '56.700000'],
+  ['MDL', 'Moldovan Leu', 'L', 2, 'Moldova', 'MD', 'indicative_only', false, true, '17.950000'],
+  ['GEL', 'Georgian Lari', '₾', 2, 'Georgia', 'GE', 'indicative_only', false, true, '2.725000'],
+  ['AMD', 'Armenian Dram', '֏', 2, 'Armenia', 'AM', 'indicative_only', false, true, '387.500000'],
+  ['AZN', 'Azerbaijani Manat', '₼', 2, 'Azerbaijan', 'AZ', 'indicative_only', false, true, '1.700000'],
+  ['BYN', 'Belarusian Ruble', 'Br', 2, 'Belarus', 'BY', 'indicative_only', false, true, '3.280000'],
+  ['RUB', 'Russian Ruble', '₽', 2, 'Russia', 'RU', 'indicative_only', false, true, '97.500000'],
+
+  // Asia-Pacific
+  ['INR', 'Indian Rupee', '₹', 2, 'India', 'IN', 'active', true, true, '84.120000'],
+  ['IDR', 'Indonesian Rupiah', 'Rp', 2, 'Indonesia', 'ID', 'active', true, true, '15780.000000'],
+  ['MYR', 'Malaysian Ringgit', 'RM', 2, 'Malaysia', 'MY', 'active', true, true, '4.385000'],
+  ['PHP', 'Philippine Peso', '₱', 2, 'Philippines', 'PH', 'active', true, true, '58.450000'],
+  ['THB', 'Thai Baht', '฿', 2, 'Thailand', 'TH', 'active', true, true, '34.150000'],
+  ['VND', 'Vietnamese Dong', '₫', 0, 'Vietnam', 'VN', 'active', true, true, '25380.000000'],
+  ['KRW', 'South Korean Won', '₩', 0, 'South Korea', 'KR', 'active', true, true, '1388.000000'],
+  ['TWD', 'New Taiwan Dollar', 'NT$', 2, 'Taiwan', 'TW', 'indicative_only', false, true, '32.250000'],
+  ['PKR', 'Pakistani Rupee', '₨', 2, 'Pakistan', 'PK', 'active', true, true, '277.800000'],
+  ['BDT', 'Bangladeshi Taka', '৳', 2, 'Bangladesh', 'BD', 'active', true, true, '119.500000'],
+  ['LKR', 'Sri Lankan Rupee', 'Rs', 2, 'Sri Lanka', 'LK', 'active', true, true, '292.800000'],
+  ['NPR', 'Nepalese Rupee', '₨', 2, 'Nepal', 'NP', 'indicative_only', false, true, '134.600000'],
+  ['MMK', 'Myanmar Kyat', 'K', 2, 'Myanmar', 'MM', 'indicative_only', false, true, '2100.000000'],
+  ['KHR', 'Cambodian Riel', '៛', 2, 'Cambodia', 'KH', 'indicative_only', false, true, '4065.000000'],
+  ['LAK', 'Lao Kip', '₭', 2, 'Laos', 'LA', 'indicative_only', false, true, '21950.000000'],
+  ['MNT', 'Mongolian Tögrög', '₮', 2, 'Mongolia', 'MN', 'indicative_only', false, true, '3410.000000'],
+  ['BND', 'Brunei Dollar', 'B$', 2, 'Brunei', 'BN', 'indicative_only', false, true, '1.341000'],
+  ['MOP', 'Macanese Pataca', 'MOP$', 2, 'Macao', 'MO', 'indicative_only', false, true, '8.015000'],
+  ['MVR', 'Maldivian Rufiyaa', 'Rf', 2, 'Maldives', 'MV', 'indicative_only', false, true, '15.420000'],
+  ['BTN', 'Bhutanese Ngultrum', 'Nu.', 2, 'Bhutan', 'BT', 'indicative_only', false, true, '84.120000'],
+  ['AFN', 'Afghan Afghani', '؋', 2, 'Afghanistan', 'AF', 'indicative_only', false, true, '68.500000'],
+  ['KZT', 'Kazakhstani Tenge', '₸', 2, 'Kazakhstan', 'KZ', 'indicative_only', false, true, '492.000000'],
+  ['UZS', 'Uzbekistani Som', 'soʻm', 2, 'Uzbekistan', 'UZ', 'indicative_only', false, true, '12820.000000'],
+  ['KGS', 'Kyrgyzstani Som', 'с', 2, 'Kyrgyzstan', 'KG', 'indicative_only', false, true, '86.450000'],
+  ['TJS', 'Tajikistani Somoni', 'ЅМ', 2, 'Tajikistan', 'TJ', 'indicative_only', false, true, '10.680000'],
+  ['TMT', 'Turkmenistani Manat', 'm', 2, 'Turkmenistan', 'TM', 'indicative_only', false, true, '3.500000'],
+  ['FJD', 'Fijian Dollar', 'FJ$', 2, 'Fiji', 'FJ', 'indicative_only', false, true, '2.255000'],
+  ['PGK', 'Papua New Guinean Kina', 'K', 2, 'Papua New Guinea', 'PG', 'indicative_only', false, true, '3.980000'],
+  ['SBD', 'Solomon Islands Dollar', 'SI$', 2, 'Solomon Islands', 'SB', 'indicative_only', false, true, '8.420000'],
+  ['TOP', 'Tongan Paʻanga', 'T$', 2, 'Tonga', 'TO', 'indicative_only', false, true, '2.360000'],
+  ['VUV', 'Vanuatu Vatu', 'VT', 0, 'Vanuatu', 'VU', 'indicative_only', false, true, '119.500000'],
+  ['WST', 'Samoan Tālā', 'WS$', 2, 'Samoa', 'WS', 'indicative_only', false, true, '2.760000'],
+  ['XPF', 'CFP Franc', '₣', 0, 'French Polynesia', 'PF', 'indicative_only', false, true, '110.000000'],
+
+  // Middle East
+  ['AED', 'UAE Dirham', 'AED', 2, 'United Arab Emirates', 'AE', 'active', true, true, '3.672500'],
+  ['SAR', 'Saudi Riyal', '﷼', 2, 'Saudi Arabia', 'SA', 'active', true, true, '3.750000'],
+  ['QAR', 'Qatari Riyal', 'QR', 2, 'Qatar', 'QA', 'active', true, true, '3.640000'],
+  ['KWD', 'Kuwaiti Dinar', 'KD', 3, 'Kuwait', 'KW', 'indicative_only', false, true, '0.306500'],
+  ['BHD', 'Bahraini Dinar', 'BD', 3, 'Bahrain', 'BH', 'indicative_only', false, true, '0.377000'],
+  ['OMR', 'Omani Rial', 'OMR', 3, 'Oman', 'OM', 'indicative_only', false, true, '0.384500'],
+  ['JOD', 'Jordanian Dinar', 'JD', 3, 'Jordan', 'JO', 'indicative_only', false, true, '0.709000'],
+  ['ILS', 'Israeli New Shekel', '₪', 2, 'Israel', 'IL', 'active', true, true, '3.725000'],
+  ['IQD', 'Iraqi Dinar', 'IQD', 3, 'Iraq', 'IQ', 'indicative_only', false, true, '1310.000000'],
+  ['LBP', 'Lebanese Pound', 'L£', 2, 'Lebanon', 'LB', 'indicative_only', false, true, '89500.000000'],
+  ['YER', 'Yemeni Rial', '﷼', 2, 'Yemen', 'YE', 'indicative_only', false, true, '250.250000'],
+  ['SYP', 'Syrian Pound', '£S', 2, 'Syria', 'SY', 'indicative_only', false, true, '13002.000000'],
+  ['IRR', 'Iranian Rial', '﷼', 2, 'Iran', 'IR', 'indicative_only', false, true, '42080.000000'],
+
+  // Latin America & Caribbean
+  ['MXN', 'Mexican Peso', 'MX$', 2, 'Mexico', 'MX', 'active', true, true, '20.150000'],
+  ['BRL', 'Brazilian Real', 'R$', 2, 'Brazil', 'BR', 'active', true, true, '5.785000'],
+  ['ARS', 'Argentine Peso', 'AR$', 2, 'Argentina', 'AR', 'indicative_only', false, true, '998.000000'],
+  ['CLP', 'Chilean Peso', 'CLP$', 0, 'Chile', 'CL', 'active', true, true, '962.000000'],
+  ['COP', 'Colombian Peso', 'COL$', 2, 'Colombia', 'CO', 'active', true, true, '4385.000000'],
+  ['PEN', 'Peruvian Sol', 'S/', 2, 'Peru', 'PE', 'active', true, true, '3.775000'],
+  ['UYU', 'Uruguayan Peso', '$U', 2, 'Uruguay', 'UY', 'indicative_only', false, true, '42.300000'],
+  ['BOB', 'Bolivian Boliviano', 'Bs.', 2, 'Bolivia', 'BO', 'indicative_only', false, true, '6.910000'],
+  ['PYG', 'Paraguayan Guaraní', '₲', 0, 'Paraguay', 'PY', 'indicative_only', false, true, '7785.000000'],
+  ['VES', 'Venezuelan Bolívar', 'Bs.S', 2, 'Venezuela', 'VE', 'indicative_only', false, true, '44.900000'],
+  ['CRC', 'Costa Rican Colón', '₡', 2, 'Costa Rica', 'CR', 'indicative_only', false, true, '512.000000'],
+  ['DOP', 'Dominican Peso', 'RD$', 2, 'Dominican Republic', 'DO', 'indicative_only', false, true, '60.150000'],
+  ['GTQ', 'Guatemalan Quetzal', 'Q', 2, 'Guatemala', 'GT', 'indicative_only', false, true, '7.720000'],
+  ['HNL', 'Honduran Lempira', 'L', 2, 'Honduras', 'HN', 'indicative_only', false, true, '25.250000'],
+  ['NIO', 'Nicaraguan Córdoba', 'C$', 2, 'Nicaragua', 'NI', 'indicative_only', false, true, '36.800000'],
+  ['PAB', 'Panamanian Balboa', 'B/.', 2, 'Panama', 'PA', 'indicative_only', false, true, '1.000000'],
+  ['JMD', 'Jamaican Dollar', 'J$', 2, 'Jamaica', 'JM', 'indicative_only', false, true, '158.400000'],
+  ['TTD', 'Trinidad & Tobago Dollar', 'TT$', 2, 'Trinidad & Tobago', 'TT', 'indicative_only', false, true, '6.780000'],
+  ['BBD', 'Barbadian Dollar', 'Bds$', 2, 'Barbados', 'BB', 'indicative_only', false, true, '2.000000'],
+  ['BSD', 'Bahamian Dollar', 'B$', 2, 'Bahamas', 'BS', 'indicative_only', false, true, '1.000000'],
+  ['BZD', 'Belize Dollar', 'BZ$', 2, 'Belize', 'BZ', 'indicative_only', false, true, '2.000000'],
+  ['BMD', 'Bermudian Dollar', 'BD$', 2, 'Bermuda', 'BM', 'indicative_only', false, true, '1.000000'],
+  ['KYD', 'Cayman Islands Dollar', 'CI$', 2, 'Cayman Islands', 'KY', 'indicative_only', false, true, '0.833300'],
+  ['XCD', 'East Caribbean Dollar', 'EC$', 2, 'Eastern Caribbean', 'AG', 'indicative_only', false, true, '2.700000'],
+  ['HTG', 'Haitian Gourde', 'G', 2, 'Haiti', 'HT', 'indicative_only', false, true, '131.500000'],
+  ['CUP', 'Cuban Peso', '$MN', 2, 'Cuba', 'CU', 'indicative_only', false, true, '24.000000'],
+  ['AWG', 'Aruban Florin', 'ƒ', 2, 'Aruba', 'AW', 'indicative_only', false, true, '1.790000'],
+  ['ANG', 'Netherlands Antillean Guilder', 'ƒ', 2, 'Curaçao', 'CW', 'indicative_only', false, true, '1.790000'],
+  ['SRD', 'Surinamese Dollar', 'SR$', 2, 'Suriname', 'SR', 'indicative_only', false, true, '35.200000'],
+  ['GYD', 'Guyanese Dollar', 'G$', 2, 'Guyana', 'GY', 'indicative_only', false, true, '209.200000'],
+];
+
+function computeSendLimits(decimals: number, usdRateStr: string): { minSendUnits: string; maxSendUnits: string } {
+  const rate = Number(usdRateStr);
+  const minVal = Math.max(1, Math.round(10 * rate));
+  const maxVal = Math.max(100, Math.round(50000 * rate));
+  return {
+    minSendUnits: decimals === 0 ? String(minVal) : minVal.toFixed(decimals),
+    maxSendUnits: decimals === 0 ? String(maxVal) : maxVal.toFixed(decimals),
+  };
+}
+
+export const CURRENCY_REGISTRY: Record<string, CurrencyDefinition> = Object.fromEntries(
+  CURRENCY_CATALOG.map(
+    ([code, name, symbol, decimals, country, countryCode, availability, supportsSend, supportsReceive, usdRate]) => {
+      const limits = computeSendLimits(decimals, usdRate);
+      return [
+        code,
+        {
+          code,
+          name,
+          symbol,
+          decimals,
+          country,
+          countryCode,
+          availability,
+          supportsSend,
+          supportsReceive,
+          minSendUnits: limits.minSendUnits,
+          maxSendUnits: limits.maxSendUnits,
+        } satisfies CurrencyDefinition,
+      ];
+    }
+  )
+);
+
+export const DEMO_USD_REFERENCE_RATES: Record<string, string> = Object.fromEntries(
+  CURRENCY_CATALOG.map(([code, , , , , , , , , usdRate]) => [code, usdRate])
+);

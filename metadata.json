@@ -1,0 +1,6 @@
+{
+  "name": "ClearBridge — International Money Transfers",
+  "description": "Transparent cross-border money transfer platform with double-entry ledger architecture, decimal-safe currency conversion, fee comparison, and transfer tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
